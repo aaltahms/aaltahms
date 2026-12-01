@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 1000px)" srcset="./assets/blueprint-compact.svg">
-  <img src="./assets/blueprint.svg" width="100%" alt="Aymen Al-Tahmschi · Engineering Systems &amp; Computing at the University of Guelph">
+  <source media="(max-width: 1000px)" srcset="./assets/profile-blueprint-compact.svg">
+  <img src="./assets/profile-blueprint.svg" width="100%" alt="Aymen Al-Tahmschi · Engineering Systems &amp; Computing at the University of Guelph">
 </picture>
 
 <p align="center">
