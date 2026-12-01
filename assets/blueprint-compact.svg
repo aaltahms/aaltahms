@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="350" viewBox="0 0 400 350" role="img" aria-labelledby="title desc">
+  <title id="title">Aymen Al-Tahmschi · Engineering notebook</title>
+  <desc id="desc">ZedBoard matrix multiplier. Worst-case latency fell from 106 to 34 clock cycles in C/RTL co-simulation. The team compared 21 designs, including loop unrolling and input-array partitioning.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#3d639c" stroke-width=".8"/>
+    </pattern>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="m-2 2 4-4 M0 7 7 0 m-2 9 4-4" fill="none" stroke="#b9f2ff" stroke-width="1.5"/>
+    </pattern>
+    <style>
+      text {fill:#f4f6ef;font-family:Arial,Helvetica,sans-serif}
+      .label,.tag,.mono {font-family:ui-monospace,Menlo,Consolas,monospace}
+      .tag {font-size:13px;letter-spacing:.7px;font-weight:bold}
+      .label {font-size:13px;letter-spacing:1px;fill:#b9f2ff}
+      .mono {font-size:15px}
+    </style>
+  </defs>
+  <rect width="400" height="350" fill="#183f79"/>
+  <rect width="400" height="350" fill="url(#grid)"/>
+  <g fill="none" stroke="#b4d4ef">
+    <path d="M16 36h368 M16 98h368v231H16z M16 235h368"/>
+    <path d="M11 98h10m-5-5v10 M379 98h10m-5-5v10 M11 329h10m-5-5v10 M379 329h10m-5-5v10"/>
+  </g>
+  <text class="tag" x="16" y="26">ENGINEERING NOTEBOOK</text>
+  <text class="tag" x="384" y="26" text-anchor="end">DIGITAL HARDWARE</text>
+  <text x="15" y="79" font-size="37" font-weight="700" letter-spacing="-1.7">Aymen Al-Tahmschi</text>
+  <text class="label" x="29" y="123">MATRIX MULTIPLIER</text>
+  <g font-size="49" font-weight="700" letter-spacing="-2">
+    <text x="27" y="174">106</text>
+    <path d="M123 157h38m-9-8 9 8-9 8" stroke="#b9f2ff" stroke-width="2.5" fill="none"/>
+    <text x="177" y="174" style="fill:#b9f2ff">34</text>
+  </g>
+  <text class="mono" x="29" y="196">Worst-case clock cycles</text>
+  <rect x="29" y="208" width="180" height="5" fill="url(#hatch)" stroke="#b9f2ff"/>
+  <rect x="29" y="219" width="57.74" height="5" fill="#b9f2ff"/>
+  <text class="label" x="29" y="258">METHOD</text>
+  <text class="mono" x="29" y="278">C/RTL co-simulation · 21 designs</text>
+  <text class="label" x="29" y="300">DESIGN CHANGES</text>
+  <text class="mono" x="29" y="320">Loop unrolling + array partitioning</text>
+</svg>
