@@ -58,9 +58,11 @@ I’m an **Engineering Systems & Computing co-op student at the University of Gu
 - **Applications & testing** · React, Node.js, AppKit, SQLite, GitHub Actions, NVC, GHDL
 - **Signals & modelling** · MATLAB, Simulink, audio DSP, real-time control
 
-## What I’m exploring at Guelph
+## Course projects at Guelph
 
-My real-time systems, wireless sensor networks, and reconfigurable computing courses have given me three different ways to study timing. In one FPGA lab, our team compared **21 matrix-multiplier designs**. Unrolling the product loop and splitting the input arrays cut worst-case latency from **106 to 34 clock cycles** in co-simulation. In another lab, we ran a **200 ms control loop on an STM32** and watched how a change in plant gain affected settling time.
+- **Wireless sensor networks.** Our team built an XBee leak detector that identifies the reporting room. I’ve published the receiver, the timing logs, and a way to reproduce the **1.14 s median** across 28 manually marked bench trials. The same collection includes the C++ routing model and a recorded 100-node OMNeT++ run. [Wireless projects](https://github.com/aaltahms/wireless-sensor-network-labs)
+- **Embedded reconfigurable computing.** Our team carried a four-bit VHDL ALU into a two-lane SIMD processor. You can rerun the original testbench, check all **2,048** ALU inputs, and explore the FPGA timing and profiling results, including our **106-to-34-cycle** matrix multiplier. [FPGA designs and measurements](https://github.com/aaltahms/fpga-design-and-profiling)
+- **Real-time systems.** We ran a **200 ms** control loop on an STM32F429. Increasing the simulated plant gain made it peak sooner but take longer to settle. The original control functions, a portable replay, and the board results are available together. [STM32 control and scheduling](https://github.com/aaltahms/stm32-real-time-control)
 
 I’ve also worked on the mechanical side. I’ve taken an assembly apart, measured the pieces, modelled them in SolidWorks, and put it back together to check that it still worked.
 
