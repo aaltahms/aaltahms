@@ -20,6 +20,17 @@ I’m an **Engineering Systems & Computing co-op student at the University of Gu
 
 <table>
   <tr>
+    <td width="50%" valign="middle">
+      <a href="https://aaltahms.github.io/#water-leak-intro"><img src="https://aaltahms.github.io/water-leak/intro.jpg" width="100%" alt="Watch the 15-second overview of the wireless leak detector"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Wireless leak detector</h3>
+      <p>I built the browser receiver and integrated two Arduino nodes. Our team’s prototype identified the right room in <strong>48 of 48</strong> leak tests, including eight with both rooms wet.</p>
+      <p><code>Arduino</code> <code>ZigBee</code> <code>Web Serial</code></p>
+      <p><a href="https://aaltahms.github.io/water-leak/intro.mp4">15s intro</a> · <a href="https://www.youtube.com/watch?v=pDxrRaRuCJU">2:52 demo</a> · <a href="https://github.com/aaltahms/wireless-sensor-network-labs/tree/main/leak-detector">Code &amp; data</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>VoicePrep</h3>
       <p>A Mac app and Audio Unit for speech. Compare a take before and after processing. In live use, the limiter looks 5 ms ahead to catch peaks.</p>
@@ -60,7 +71,7 @@ I’m an **Engineering Systems & Computing co-op student at the University of Gu
 
 ## Course projects at Guelph
 
-- **Wireless sensor networks.** Our team built an XBee leak detector that identifies the reporting room. I’ve published the receiver, the timing logs, and a way to reproduce the **1.14 s median** across 28 manually marked bench trials. The same collection includes the C++ routing model and a recorded 100-node OMNeT++ run. [Wireless projects](https://github.com/aaltahms/wireless-sensor-network-labs)
+- **Wireless sensor networks.** I measured the time from water contact to an alert. The median was **1.19 s across 24 trials**. You can [reproduce the timing results](https://github.com/aaltahms/wireless-sensor-network-labs/tree/main/leak-detector#reproduce-the-timing-results) or explore [a 100-node routing simulation](https://github.com/aaltahms/wireless-sensor-network-labs/tree/main/grid-routing).
 - **Embedded reconfigurable computing.** Our team carried a four-bit VHDL ALU into a two-lane SIMD processor. You can rerun the original testbench, check all **2,048** ALU inputs, and explore the FPGA timing and profiling results, including our **106-to-34-cycle** matrix multiplier. [FPGA designs and measurements](https://github.com/aaltahms/fpga-design-and-profiling)
 - **Real-time systems.** We ran a **200 ms** control loop on an STM32F429. Increasing the simulated plant gain made it peak sooner but take longer to settle. The original control functions, a portable replay, and the board results are available together. [STM32 control and scheduling](https://github.com/aaltahms/stm32-real-time-control)
 
