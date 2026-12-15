@@ -1,80 +1,32 @@
-<picture>
-  <source media="(max-width: 1000px)" srcset="./assets/profile-blueprint-compact.svg">
-  <img src="./assets/profile-blueprint.svg" width="100%" alt="Aymen Al-Tahmschi · Engineering Systems &amp; Computing at the University of Guelph">
-</picture>
+<a href="https://aaltahms.github.io/">
+  <picture>
+    <source media="(max-width: 720px)" srcset="./assets/aymen-mobile.png">
+    <img src="./assets/aymen.png" width="100%" alt="Hi, I’m Aymen Al-Tahmschi. Embedded systems and software. Open my portfolio.">
+  </picture>
+</a>
 
-<p align="center">
-  <a href="https://aaltahms.github.io/"><img alt="Portfolio" src="./assets/portfolio.svg"></a>&nbsp;<a href="https://www.linkedin.com/in/aymen-al-tahmschi-605750219/"><img alt="LinkedIn" src="./assets/linkedin.svg"></a>
-  <a href="mailto:aaltahms@uoguelph.ca"><img alt="Email Aymen" src="./assets/email.svg"></a>&nbsp;<a href="https://aaltahms.github.io/software-resume.pdf"><img alt="Download my software résumé" src="./assets/resume.svg"></a>
-</p>
+I study **Engineering Systems & Computing** at the University of Guelph. I like working on both ends of a wire. I’ll build the sensor, then write a tool to figure out why its readings look wrong.
 
-## Hi, I’m Aymen
+[Portfolio](https://aaltahms.github.io/) · [LinkedIn](https://www.linkedin.com/in/aymen-al-tahmschi-605750219/) · [Email](mailto:aaltahms@uoguelph.ca) · [Résumés](https://aaltahms.github.io/#resumes)
 
-I’m an **Engineering Systems & Computing co-op student at the University of Guelph**, and I expect to graduate in May 2028. I like being able to follow a problem across hardware and software. I’ve traced missing readings in sensor logs, written C++ that processes live microphone audio, and helped people get a Windows laptop working again.
+## Start with the [wireless leak detector](https://github.com/aaltahms/wireless-sensor-network-labs/tree/main/leak-detector)
 
-- **At Outlier**, I’m a freelance **Machine Learning Engineer**. I’ve developed and evaluated speech-recognition and conversational AI models across 20+ projects in Python, C++, and Java. I’ve also reviewed 250+ AI-generated code samples and fixed logic errors in 100+ implementations.
-- **At the City of Guelph**, I spent eight months on the IT service desk. I built a troubleshooting agent that ran on a user’s computer, wrote PowerShell and Python tools for the team, and presented software solutions to City IT staff.
-- **For my next co-op**, I’m interested in embedded systems, digital hardware, and software engineering. [Résumés by role](https://aaltahms.github.io/#resumes)
+Two Arduino nodes sat beside my laptop. My dashboard showed bursts of packet loss. The clue was in the sequence numbers. Both radios were reporting under the same node ID, so the receiver was reading two counters as one.
 
-## Featured projects
+I gave each node its own ID and checked the streams separately. I integrated the XBee radios and built the Web Serial dashboard. Our four-person team located **48 of 48 leaks** correctly, including all eight tests with both probes wet.
 
-<table>
-  <tr>
-    <td width="50%" valign="middle">
-      <a href="https://aaltahms.github.io/#water-leak-intro"><img src="https://aaltahms.github.io/water-leak/intro.jpg" width="100%" alt="Watch the 15-second overview of the wireless leak detector"></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Wireless leak detector</h3>
-      <p>I built the browser receiver and integrated two Arduino nodes. Our team’s prototype identified the right room in <strong>48 of 48</strong> leak tests, including eight with both rooms wet.</p>
-      <p><code>Arduino</code> <code>ZigBee</code> <code>Web Serial</code></p>
-      <p><a href="https://aaltahms.github.io/water-leak/intro.mp4">15s intro</a> · <a href="https://www.youtube.com/watch?v=pDxrRaRuCJU">2:52 demo</a> · <a href="https://github.com/aaltahms/wireless-sensor-network-labs/tree/main/leak-detector">Code &amp; data</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>VoicePrep</h3>
-      <p>A Mac app and Audio Unit for speech. Compare a take before and after processing. In live use, the limiter looks 5 ms ahead to catch peaks.</p>
-      <p><code>C++</code> <code>AppKit</code> <code>Audio Unit</code></p>
-      <p><a href="https://github.com/aaltahms/voiceprep/releases/tag/v0.1.0">Get the app &amp; plug-in</a> · <a href="https://github.com/aaltahms/voiceprep">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>SignalForge</h3>
-      <p>A tool for finding gaps in sensor logs. Replay a simulated jump from sample 39 to 50, or follow a late reading back to its place in the sequence.</p>
-      <p><code>Python</code> <code>JavaScript</code> <code>Serial I/O</code></p>
-      <p><a href="https://aaltahms.github.io/signal-forge/">Replay a recording</a> · <a href="https://github.com/aaltahms/signal-forge">Code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>ResolveAI</h3>
-      <p>A Mac support app with 12 read-only checks and 17 guided procedures. Its repair lab writes a value to a sample service and reads it back to verify the fix.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>SQLite</code></p>
-      <p><a href="https://github.com/aaltahms/resolveai/blob/main/docs/screenshots/mac-checks.png">See the diagnostics</a> · <a href="https://github.com/aaltahms/resolveai">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Six-bit FPGA adder</h3>
-      <p>I rebuilt a VHDL adder and its board display from coursework. The testbench checks all 8,192 inputs, including both carry-in values for each pair of operands.</p>
-      <p><code>VHDL</code> <code>GHDL</code> <code>Nexys A7</code></p>
-      <p><a href="https://github.com/aaltahms/hierarchical-6-bit-fpga-adder/actions">Simulation runs</a> · <a href="https://github.com/aaltahms/hierarchical-6-bit-fpga-adder">Code</a></p>
-    </td>
-  </tr>
-</table>
+[Watch the 15-second intro](https://aaltahms.github.io/#water-leak-intro) · [Full bench demo · 2:52](https://www.youtube.com/watch?v=pDxrRaRuCJU) · [Jump to both alarms · 2:06](https://www.youtube.com/watch?v=pDxrRaRuCJU&t=126s) · [Inspect the receiver log](https://github.com/aaltahms/wireless-sensor-network-labs/blob/main/leak-detector/receiver-log.csv)
 
-**More to explore.** ReverseLab lets you replay the exact input where a C function and a Python rewrite disagree. My incident-reporting CLI turns ticket records into reproducible HTML and JSON reports. [ReverseLab demo](https://aaltahms.github.io/reverse-lab/) · [Incident reporting code](https://github.com/aaltahms/gitlab-cicd-incident-report)
+## Three experiments you can try
 
-## My toolkit
+- **[Compare four FPGA schedules](https://aaltahms.github.io/#fpga).** Our fastest matrix multiplier used one DSP. Pipelining cut latency from 79 to 31 cycles, but the LUT estimate more than doubled. [Design notes and timing](https://github.com/aaltahms/fpga-design-and-profiling/blob/main/matrix.md)
+- **[Replay an STM32 control loop](https://github.com/aaltahms/stm32-real-time-control).** We increased the gain of a simulated hot-air system by 25% and kept the PID tuning fixed. It peaked sooner and took longer to settle. [Compare the traces](https://aaltahms.github.io/#stm32)
+- **[Listen to VoicePrep](https://aaltahms.github.io/#voiceprep).** Switch between two versions of the same sentence halfway through a word. I matched the average levels so the louder edit wouldn’t win by default. [C++ engine and Mac app](https://github.com/aaltahms/voiceprep)
 
-- **Languages** · Python, C, C++, Java, TypeScript, JavaScript, SQL, PowerShell
-- **Hardware & firmware** · VHDL, Verilog, SystemVerilog, Vivado, Vitis HLS, STM32, FreeRTOS
-- **Applications & testing** · React, Node.js, AppKit, SQLite, GitHub Actions, NVC, GHDL
-- **Signals & modelling** · MATLAB, Simulink, audio DSP, real-time control
+I also built [SignalForge](https://aaltahms.github.io/signal-forge/) to inspect gaps in sensor logs, [ReverseLab](https://aaltahms.github.io/reverse-lab/) to compare C and Python decoders, and [ResolveAI](https://github.com/aaltahms/resolveai) to check proposed diagnoses against the evidence in a support ticket.
 
-## Course projects at Guelph
+## Away from the bench
 
-- **Wireless sensor networks.** I measured the time from water contact to an alert. The median was **1.19 s across 24 trials**. You can [reproduce the timing results](https://github.com/aaltahms/wireless-sensor-network-labs/tree/main/leak-detector#reproduce-the-timing-results) or explore [a 100-node routing simulation](https://github.com/aaltahms/wireless-sensor-network-labs/tree/main/grid-routing).
-- **Embedded reconfigurable computing.** Our team carried a four-bit VHDL ALU into a two-lane SIMD processor. You can rerun the original testbench, check all **2,048** ALU inputs, and explore the FPGA timing and profiling results, including our **106-to-34-cycle** matrix multiplier. [FPGA designs and measurements](https://github.com/aaltahms/fpga-design-and-profiling)
-- **Real-time systems.** We ran a **200 ms** control loop on an STM32F429. Increasing the simulated plant gain made it peak sooner but take longer to settle. The original control functions, a portable replay, and the board results are available together. [STM32 control and scheduling](https://github.com/aaltahms/stm32-real-time-control)
+During an eight-month IT co-op at the **City of Guelph**, I built a troubleshooting agent that ran locally on the user’s computer. As a **Machine Learning Engineer at Outlier**, I’ve developed and evaluated speech recognition and conversational AI models across 20+ projects in Python, C++ and Java.
 
-I’ve also worked on the mechanical side. I’ve taken an assembly apart, measured the pieces, modelled them in SolidWorks, and put it back together to check that it still worked.
-
-If you’re building embedded systems, audio tools, or software that helps people troubleshoot, I’d love to hear what you’re working on. [aaltahms@uoguelph.ca](mailto:aaltahms@uoguelph.ca) · [LinkedIn](https://www.linkedin.com/in/aymen-al-tahmschi-605750219/)
+I’m looking for my next co-op in [hardware and verification](https://aaltahms.github.io/hardware-resume.pdf), [software](https://aaltahms.github.io/software-resume.pdf) or [IT and systems](https://aaltahms.github.io/it-systems-resume.pdf).
